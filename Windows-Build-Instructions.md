@@ -24,12 +24,12 @@
 + Navigate to the `bin\release` folder and copy the following files to `C:\PHYSFS-2.0.3\bin`:
 	- `physfs.dll`
 	- `test_physfs.exe`
-+ Copy the following files to `C:\PHYSFS-2.0.3\lib`
++ Copy the following files to `C:\PHYSFS-2.0.3\lib`:
 	- `physfs.exp`
 	- `physfs.lib`
 	- `test_physfs.exp`
 	- `test_physfs.lib`
-+ Navigate to the extracted `physfs-2.0.3` folder and copy the following to `C:\PHYSFS-2.0.3\include`:
++ Navigate back to `physfs-2.0.3` and copy the following to `C:\PHYSFS-2.0.3\include`:
 	- all folders
 	- all `.h` header files
 	- all `.c` source files
