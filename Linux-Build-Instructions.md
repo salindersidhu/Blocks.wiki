@@ -1,7 +1,6 @@
 ## Required Programs and Libraries:
 1. Install CMake using terminal as root by typing `sudo apt-get install cmake`
 + Install SFML using terminal as root by typing `sudo apt-get install libsfml-dev`
-+ Install OpenSSL using terminal as root by typing `sudo apt-get install libssl-ocaml-dev`
 + Download the [PhysicsFS](https://icculus.org/physfs/) source
 
 ## Compiling PhysicsFS:
